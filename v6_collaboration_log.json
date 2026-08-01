@@ -1,0 +1,47 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "Plan your garden with plots, plants, and harvest schedules.",
+      "data": {
+        "features": 6,
+        "user_stories": 6,
+        "must_have": [
+          "Create Garden Plot",
+          "Add Plants to Plot",
+          "Delete Plants"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "12 endpoints across 4 files",
+      "data": {
+        "endpoints": 12
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture for the Garden Planner application is generally well-structured and adheres to the FastAPI framework standards. However, the",
+      "data": {
+        "critical_issues": 2,
+        "auth_endpoints": 6,
+        "pagination_required": 2
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 61/100",
+      "data": {
+        "total_time": 174.91,
+        "can_export": false
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
